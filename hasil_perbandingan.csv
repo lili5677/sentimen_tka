@@ -1,0 +1,5 @@
+Model,Accuracy,Precision,Recall,F1-score
+Naive Bayes,0.497,0.5096,0.4545,0.4718
+Logistic Regression,0.6168,0.5848,0.5889,0.5867
+SVM (LinearSVC),0.6467,0.6763,0.591,0.6164
+IndoBERTweet,0.6766,0.6654,0.6879,0.6746
