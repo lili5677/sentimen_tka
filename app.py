@@ -1,7 +1,7 @@
 import joblib, pandas as pd, streamlit as st
 from preprocess import preprocess, preprocess_tokens
 
-st.set_page_config(page_title="Sentimen Kebijakan TKA", page_icon="📊", layout="wide")
+st.set_page_config(page_title="Sentimen Kebijakan TKA", page_icon="icon.png", layout="wide")
 st.title("Analisis Sentimen Komentar terhadap Kebijakan TKA")
 st.caption("Proyek Akhir Text Mining · TF-IDF + model machine learning klasik · data: komentar Instagram")
 
